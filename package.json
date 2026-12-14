@@ -1,0 +1,12 @@
+{
+  "name": "sahane-satranc-ws",
+  "version": "1.0.0",
+  "description": "Şahane Satranç çevrimiçi WebSocket sunucusu",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
