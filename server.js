@@ -48,10 +48,12 @@ function initBoard() {
     Array(8).fill(null),
     Array(8).fill(null),
     Array(8).fill(null),
+    Array(8).fill(null),
     Array(8).fill("wP"),
     back.map((p) => "w" + p),
   ];
 }
+
 
 function cloneBoard(b) {
   return b.map((r) => r.slice());
