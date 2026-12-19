@@ -650,6 +650,7 @@ wss.on("connection", (ws) => {
       }
 
       waitingQueue.push({ ws, clientId: cid, tcBase, tcInc });
+      console.log("MATCH QUEUE:", waitingQueue.map(p => ({clientId:p.clientId,tcBase:p.tcBase,tcInc:p.tcInc})));
       if (!tryMatchPlayers()) {
         safeSend(ws, { type: "waiting" });
       }
